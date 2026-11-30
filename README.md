@@ -65,7 +65,7 @@ Working across social media, CRM, local SEO and digital growth.
 | React | Node.js | PostgreSQL |
 | TypeScript | Express.js | Redis |
 | JavaScript | REST APIs | Prisma |
-| Tailwind CSS | Capacitor | Railway |
+| Tailwind CSS | React | Railway |
 | Vite | Authentication & RBAC | Sentry |
 
 ## Engineering Philosophy
