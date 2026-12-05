@@ -51,14 +51,6 @@ Building digital experiences and technology-driven business solutions.
 
 → https://elveiq.in
 
-### 03 · Scaliz
-**Business Growth Platform**
-
-Working across social media, CRM, local SEO and digital growth.
-
-→ https://scaliz.in
-
-## Engineering Stack
 
 | FRONTEND | BACKEND | DATABASE & INFRASTRUCTURE |
 |---|---|---|
